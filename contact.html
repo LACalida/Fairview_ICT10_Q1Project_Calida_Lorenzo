@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Manila's Hero Burgers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+  <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+  <style>
+    body {
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: #f8f9fa;
+      padding-bottom: 40px;
+    }
+    .logo {
+      width: 70px;
+      margin-bottom: 10px;
+    }
+    .hero-title {
+      font-weight: 700;
+      font-size: 2rem;
+    }
+    .hero-section {
+      text-align: center;
+      margin-top: 80px;
+      margin-bottom: 30px;
+    }
+    .contact-form-container {
+      max-width: 430px;
+      margin: 0 auto 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 28px 22px 18px 22px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .contact-form-container label {
+      font-weight: 500;
+    }
+    .contact-info {
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Manila's Hero Burgers</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="order.html">Order</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="hero-section">
+    <img src="LOGO.png" alt="Logo" class="logo">
+    <div class="hero-title">Contact Us</div>
+    <p class="text-muted mb-0">We'd love to hear from you!</p>
+  </div>
+  <div class="contact-form-container">
+    <form>
+      <input id="contact_name" type="text" class="form-control mb-3" placeholder="Your Name">
+      <input type="email" class="form-control mb-3" placeholder="Your Email">
+      <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+<button type="button" id="sendBtn" class="btn btn-dark w-100 fw-semibold" py-click="show_thankyou">Send Message</button>
+    </form>
+    <div id="thankyouMsg" class="alert alert-success mt-3"></div>
+    <div class="contact-info">
+      <p class="mt-3 mb-1"><strong>Email:</strong> heroburgersph@gmail.com</p>
+      <p class="mb-0"><strong>Phone:</strong> +63 945 309 8298</p>
+<p class="mb-0"><strong>Location:</strong> 67 cor. Sigma Ave. and Biringan Ave., Kingdom of Tondo, Manila</p>
+    </div>
+  </div>
+  <script type="py" src="main.py"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
